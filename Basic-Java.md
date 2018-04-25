@@ -34,7 +34,7 @@ public class CreativeAndInformativeName{
     boolean Audraaron = true;
     //Here is a global variable
 
-    public static void main (String args[]){
+    public static void main (String []args){
         boolean AudreyIsShipped = Audraaron;
         //Note that AudreyIsShipped will be set to true, because we can set it to Audraaron. We can use
         //the global variable to affect the local variable.
@@ -75,3 +75,7 @@ public class CreativeAndInformativeName{
 
 ### **Objects**
 * Data structures that can have things and can 
+* 
+
+### **TIPS AND TRICKS**
+* Hold ctrl and press / to comment the highlighted section, press again to uncomment it
