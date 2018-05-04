@@ -75,7 +75,13 @@ public class CreativeAndInformativeName{
 
 ### **Objects**
 * Data structures that can have things and can 
-* 
+
+***
+### **Inheritance**
+* Preacher example: Class Preacher can preach, make another class priest that extends preacher then give ability to baptize and then a cultist class that extends preacher that has the ability to recruit
+* Priest AND cultist can be preachers, but not all preachers are priest and cultist, that is why priest and cultist are able to do more than preacher
+
+***
 
 ### **TIPS AND TRICKS**
 * Hold ctrl and press / to comment the highlighted section, press again to uncomment it
