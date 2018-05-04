@@ -77,10 +77,17 @@ public class CreativeAndInformativeName{
 * Data structures that can have things and can 
 
 ***
+
 ### **Inheritance**
 * Preacher example: Class Preacher can preach, make another class priest that extends preacher then give ability to baptize and then a cultist class that extends preacher that has the ability to recruit
 * Priest AND cultist can be preachers, but not all preachers are priest and cultist, that is why priest and cultist are able to do more than preacher
 
+***
+### **Array List**
+* Array list syntax: ArrayList<generic type> name = new ArrayList<same generic type>();
+* name.add(new generictype);, this is syntax for adding
+* going off preacher example, Make a arraylist that is named congreg, ie Congregation, that takes preacher as generic type. congreg.add(new Preacher); <- this works congreg.add(new Priest)<- this works congreg.get(0(this gets preacher)).preach() works, congreg.get(1(this gets priest)).preach() <- works, but congreg.get(1).baptize() does not work, this is because the array list assumes all the objects in the array are preachers
+* There is a solution ((Priest)congreg.get(1)).baptize();, note this does not work with preachers or cultist because they are not priest 
 ***
 
 ### **TIPS AND TRICKS**
