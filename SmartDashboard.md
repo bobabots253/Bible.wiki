@@ -13,6 +13,7 @@
 stores data the same way as primitive types
 * Generic type determines what object the chooser will support
 * Apparently all objects can have an access type
-* Syntax of a sendable chooser: SendableChooser<generic type> name = new SendableChooser()<same generic type>;
+* Syntax of a sendable chooser: SendableChooser<generic type> name = new SendableChooser<same generic type>();
+*
 
 
