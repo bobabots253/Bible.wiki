@@ -3,6 +3,8 @@
 * usually displays data as textbox, primary data type: strings, number, boolean, each have individual calls method putNumber, putBoolean, putString
 * Formatting: numbers->progress bars and number lines, boolean->boolean box(green true, red false) eric says good thing is very visible to driver, String->none(no need for it) just put it as string
 * buttons, use putData method to add commands, these as sendable types, when you add a command on SmartDashbord with putData it appears a button(press once it start(held) press again it stops(release))
+* Some syntax: SmartDashboard.putData(name of something), this works, but it would overwrite the chooser if you put something else like that with a different something
+* Instead do this SmartDashboard.putData("name", name); this refers to a area name and replaces it with name info, and then later if you want to change that specific area say SmartDashboard.putData("name", somethingElse);
 
 ***
 
@@ -14,6 +16,7 @@ stores data the same way as primitive types
 * Generic type determines what object the chooser will support
 * Apparently all objects can have an access type
 * Syntax of a sendable chooser: SendableChooser<generic type> name = new SendableChooser<same generic type>();
-*
-
+* You can cast choosers, but most times there is no point: similar to casting in array list
+* AddObject will add object as a choice
+* AddDefault same as AddObject and make the choice the default choice 
 
