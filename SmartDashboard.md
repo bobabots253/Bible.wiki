@@ -9,7 +9,7 @@
 ***
 
 ### **Sendable Choosers**
-* can be set to the  SmartDashboard using putData, Radio buttons
+* can be sent to the  SmartDashboard using putData, Radio buttons
 * You have to put a generic type when creating a sendable chooser, it has to be an object
 * You also have to use a wrapper class, essentially a wrapper class is an object version of primitive types,
 stores data the same way as primitive types
@@ -19,4 +19,13 @@ stores data the same way as primitive types
 * You can cast choosers, but most times there is no point: similar to casting in array list
 * AddObject will add object as a choice
 * AddDefault same as AddObject and make the choice the default choice 
+* getSelected gets the object that is selected by the chooser
+* Returns the object selected by sendable chooser
+* Always have to make a default choice otherwise it might equal null
+* Used to get data from user about current match before it starts
+* Used to get our robots position, we select it via smartdashboard
+
+
+
+
 
