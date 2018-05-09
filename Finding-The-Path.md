@@ -25,7 +25,16 @@
 * alternate is a visual version of this, which uses Jaci's code
 **MORAL OF STORY: USE THIS BIH**
 **Now some Technical stuff**
+* Jaci's pathfinder runs off trajectory objects
+* Creates an array of way points, and trajectory can config objects
+* each way point has a value X, Y, and angle
+* X and Y are in meters and angles are in degress
+* Attempts to follow way points for the path
+* The traj object holds the max speed, max acceleration, max jerk, and other things
 * 
+
+
+
 
 
 
