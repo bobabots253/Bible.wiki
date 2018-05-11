@@ -1,5 +1,5 @@
 # FINDING THE PATH
-###**Vannakas path generator**
+### **Vannakas path generator**
 * Very obsolete, do not use
 * Puts points and angles on graph, allowed for a visual presentation
 * As well as peak velocity, and acceleration 
@@ -9,7 +9,7 @@
 
 *** 
 
-###**Jaci, aka our lady and savior**
+### **Jaci, aka our lady and savior**
 * This is what Vannaka was based off of
 * Eric thot
 * HE WAS WRONG
@@ -24,6 +24,9 @@
 * One failure was that our auto path was not fast enough, this was because eric didn't want the robot to tip and joe didn't want to change it too much so the auto won't fail
 * alternate is a visual version of this, which uses Jaci's code
 **MORAL OF STORY: USE THIS BIH**
+
+***
+
 **Now some Technical stuff**
 * Jaci's pathfinder runs off trajectory objects
 * Creates an array of way points, and trajectory can config objects
@@ -31,7 +34,21 @@
 * X and Y are in meters and angles are in degress
 * Attempts to follow way points for the path
 * The traj object holds the max speed, max acceleration, max jerk, and other things
-* 
+**Some stuff in GoToTrajec**
+* First we make to pairs of objects, trajecRight and trajecLeft, and followerRight and follower Left
+* Then two boolean variables invert and isTimed
+* We then make a TrajectoryContainer container parameter and a double timeout
+* in there we refer to the container in the method with just container parameter and make a timeout 
+* In object of trajec that we create we the trajec in the container
+* We make a TankModifier and make a new Tank Modifier with trajec inside
+* We convert the constant of the wheel base into feet
+* We make two turnerary statements that ask if invert is true set Left to Left and set Right to Right else we set it opposite
+* In the initializing method we reset gyro to 0
+* In execute we repeatedly do these couple things
+* We calculate the robots position Find the desired heading, which is basically the angle we turn the robot, and If invert is true then we flip the angle by multiplying by -1
+* We make a double turn and * it by angle differance
+* The we change the drive by adding turn to Left and subtracting from right
+* In is finished it checks if the left and right is done or if timed out is done, else we return the finished encoders
 
 
 
