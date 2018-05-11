@@ -49,7 +49,12 @@
 * We make a double turn and * it by angle differance
 * The we change the drive by adding turn to Left and subtracting from right
 * In is finished it checks if the left and right is done or if timed out is done, else we return the finished encoders
-
+**GoToTrajecReverse**
+* A lot of this is opposite, isTimed is set to false
+* this.invert is set to the same this but there is a ! symbol before the assignment
+* follower objects are set to the other side when invert is false and set to the same side when invert is true
+* the drive is not multiplied by negative and is just positive
+* We calculate the robots yaw with the negative
 
 
 
