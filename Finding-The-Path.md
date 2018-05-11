@@ -42,7 +42,7 @@
 * In object of trajec that we create we the trajec in the container
 * We make a TankModifier and make a new Tank Modifier with trajec inside
 * We convert the constant of the wheel base into feet
-* We make two turnerary statements that ask if invert is true set Left to Left and set Right to Right else we set it opposite
+* We make two ternary statements that ask if invert is false set Left to Left and set Right to Right else we set it opposite
 * In the initializing method we reset gyro to 0
 * In execute we repeatedly do these couple things
 * We calculate the robots position Find the desired heading, which is basically the angle we turn the robot, and If invert is true then we flip the angle by multiplying by -1
