@@ -106,4 +106,11 @@ public class CreativeAndInformativeName{
 ***
 
 ### **Over Loading**
-* When you give two parmeters in different methods the same name
+* When you give two methods with the same name with different parameters
+
+***
+
+### **enumerated types**
+* custom primitive types, sorta like booleans with limited values. ex. position enumerated types in code 2018 have three values: left, center, and right. 
+* how to create: header is the access type enum and name, for position enum- public enum position{ define } 
+* compare variable to a enum constant. to check for different states without using other data types.  
