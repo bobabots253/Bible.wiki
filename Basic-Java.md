@@ -92,6 +92,7 @@ public class CreativeAndInformativeName{
 
 ### **TIPS AND TRICKS**
 * Hold ctrl and press / to comment the highlighted section, press again to uncomment it
+* Ctrl + i to auto format, NANI
 
 ***
 
