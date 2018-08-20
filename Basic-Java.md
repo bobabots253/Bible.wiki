@@ -3,6 +3,8 @@
 
 ***
 
+All variables must be declared with a type. While you can create your own types, Java comes with a few built in, called primitive types. Here's a list of a few of them:
+
 | Type | Function | Example |
 | --- | --- | --- |
 | int | all whole real numbers | `8` `16` `254` `604` |
@@ -13,18 +15,23 @@
 ***
 
 ### **Casting types**
-* (type)(value) Ex: (int)(5.0)//This changes the double value and changes into 5
+Some types can be converted into others. For example, a double can be converted to an int, and vice versa.
+
+```
+double x = 15.49;
+x = (int)x;
+```
+
+Note that, when casting int to double, it will cut off the decimal. 
 
 ***
 
 ### **Creating Variables**
-* int n = 5;
+* `int n = 5;`
 * (type) (name) = (value);
 * The computer stores this as bits
-* There are two parts in a variable
-* The declaration and the assignment
+* There are two parts in a variable -- declaration and assignment
 * Declaration allocates memory space to a variable/assignment stores value into the memory
-* Don't declare too many, takes up a lot of space that roborio cannot handle
 
 * global variables, or fields, are declared inside a class (because everything is declared inside a class) but outside of everything else. This way, it can be used across all methods because it is outside them and thus extends to all of them
 
