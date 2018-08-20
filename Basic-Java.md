@@ -37,7 +37,7 @@ Note that, when casting int to double, it will cut off the decimal.
 
 Example:
 
-
+```
 public class CreativeAndInformativeName{
 
     boolean Audraaron = true;
@@ -65,6 +65,7 @@ public class CreativeAndInformativeName{
         }
     }
 }
+```
 
 
 
