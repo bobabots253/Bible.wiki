@@ -3,10 +3,12 @@
 
 ***
 
-* int is a data type that includes all whole real numbers
-* doubles are all numbers with decimals
-* char is one single letter stored between single quotes (apostrophes)
-* boolean is either true or false value
+| Type | Function | Example |
+| --- | --- | --- |
+| int | all whole real numbers | `8` `16` `254` `604` |
+| double | all numbers with decimals  | `3.14159` `6.022` `15.0` |
+| char | single character | `'b'` `'x'` `'l'` |
+| boolean | true or false | `true` `false` |
 
 ***
 
