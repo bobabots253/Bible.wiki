@@ -40,28 +40,28 @@ Example:
 ```
 public class CreativeAndInformativeName{
 
-    boolean Audraaron = true;
+    boolean Carodan = true;
     //Here is a global variable
 
     public static void main (String []args){
-        boolean AudreyIsShipped = Audraaron;
-        //Note that AudreyIsShipped will be set to true, because we can set it to Audraaron. We can use
+        boolean CarolynIsShipped = Carodan;
+        //Note that CarolynIsShipped will be set to true, because we can set it to Carolyn. We can use
         //the global variable to affect the local variable.
 
-        System.out.println("Audraaron = " + Audraaron);
+        System.out.println("Carodan = " + Carodan);
         //This code would print Audraaron = True because Audraaron is a global variable.
 
-        System.out.println("Audramir = " + Audramir);
-        //This line would cause the program to not work because Audramir is not in the scope of the method,
+        System.out.println("Aidalyn = " + Aidalyn);
+        //This line would cause the program to not work because Aidalyn is not in the scope of the method,
         //given that Audramir is not a global variable.
 
-        System.out.println("Audrey is shipped = " + AudreyIsShipped);
-        //AudreyIsShipped is in the scope of the method, given that it is in the method.
+        System.out.println("Carolyn is shipped = " + CarodanIsShipped);
+        //CarolynIsShipped is in the scope of the method, given that it is in the method.
     }
 
     public void ships () {
-        if(Audraaron){
-            boolean Audramir = false;
+        if(Carodan){
+            boolean Aidalyn = false;
         }
     }
 }
@@ -76,6 +76,7 @@ public class CreativeAndInformativeName{
 * make objects
 * run things
 * store stuff
+
 **Names of these actions**
 * Blueprint
 * Application
