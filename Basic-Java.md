@@ -2,6 +2,8 @@
 
 If you need to learn Java or practice, go to [Codecademy](https://www.codecademy.com/learn/learn-java) to learn things. Because we are busy ~~watching YouTube videos, drinking boba, eating ramen, and looking up memes~~ coding the robot and other programming things.
 
+<sub><sup>~~Also we're too lazy to actually teach.~~</sup></sub>
+
 ### **Primitive types in Java**
 
 ***
