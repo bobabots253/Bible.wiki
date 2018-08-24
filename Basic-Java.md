@@ -155,13 +155,14 @@ Repeat #3
 */
 ```
 
+Do while loops are basically while loops that run their code at least once.
+
 ```
-var x=35;
-var y=5*7;
-
-if(x==y)
-
-***
+do{
+    System.out.println("This wouldn't run in a while loop.");
+}while(false);
+//Runs once, even though the condition is false.
+```
 
 Example:
 
