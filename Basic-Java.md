@@ -136,7 +136,23 @@ Keep in mind this will break things. Code that goes on forever is, unsurprisingl
 For loops run for a certain number of times determined by the for loop.
 
 ```
-for (int i=0; i<=
+for (int i=0; i<3; i++){
+    System.out.println("Repeat no. " + i);
+}
+/*Prints:
+Repeat no. 0
+Repeat no. 1
+Repeat no. 2
+*/
+
+for (int i=1; i<=3; i++){
+    System.out.println("Repeat #"+i);
+}
+/*Prints:
+Repeat #1
+Repeat #2
+Repeat #3
+*/
 ```
 
 ```
