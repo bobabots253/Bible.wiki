@@ -35,6 +35,9 @@ Note that when casting int to double, it will cut off the decimal, rounding down
 
 * global variables, or fields, are declared inside a class (because everything is declared inside a class) but outside of everything else. This way, it can be used across all methods because it is outside them and thus extends to all of them
 
+### **Conditionals and Loops**
+
+
 Example:
 
 ```
@@ -49,11 +52,11 @@ public class CreativeAndInformativeName{
         //the global variable to affect the local variable.
 
         System.out.println("Carodan = " + Carodan);
-        //This code would print Audraaron = True because Audraaron is a global variable.
+        //This code would print Carodan = True because Carodan is a global variable.
 
         System.out.println("Aidalyn = " + Aidalyn);
         //This line would cause the program to not work because Aidalyn is not in the scope of the method,
-        //given that Audramir is not a global variable.
+        //given that Aidalyn is not a global variable.
 
         System.out.println("Carolyn is shipped = " + CarodanIsShipped);
         //CarolynIsShipped is in the scope of the method, given that it is in the method.
