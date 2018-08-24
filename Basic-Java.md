@@ -16,13 +16,13 @@ All variables must be declared with a type. While you can create your own types,
 
 ### **Strings and println**
 
-* A String is a type of object that stores a bit of text.
+A String is a type of object that stores a bit of text.
 
 ```
 String x = "HeLlO WoRlD.";
 ```
 
-*One can print a String using System.out.println() or System.out.print(). The difference between the two is that println makes a new line, while print just appends text to the end of the last line of text.
+One can print a String using System.out.println() or System.out.print(). The difference between the two is that println makes a new line, while print just appends text to the end of the last line of text.
 
 ```
 String x = "There are ";
@@ -63,13 +63,81 @@ Note that when casting int to double, it will cut off the decimal, rounding down
 
 ***
 
-### **Conditionals and Loops**
+### **Operators, Conditionals, and Loops**
 
-* Relational operators test if something is true or not.
-* Examples include == (equals), != (not equals
+Relational operators test if something is true or not.
+Examples include:
+* == (equals)
+* != (not equals)
+* > (greater than)
+* < (less than)
+* >= (greater than or equal to)
+* <= (i'm sure you can guess).
 
-* If statements are statements that execute the code inside them if as a certain condition is true.
+```
+3==3; //returns true
+3==4; //returns false
+3!=4; //returns true
+3<4; //returns true
+3<3; //returns false
+3<=3; //returns true
+```
 
+Then there are boolean operators, who compare booleans:
+* && (and; returns true if both compared booleans are true)
+* || (or; returns true if at least one compared boolean is true)
+* ! (not; inverts a boolean - false becomes true, true becomes false)
+
+If statements are statements that execute the code inside them if as a certain condition is true.
+Else statements are added to if statements and execute if the if statement doesn't execute.
+If-else statements are also added to if statements. They're basically if statements of the if statements.
+
+```
+boolean Audraaron=true;
+
+if (false){
+    System.out.println("YOU WILL NEVER SEE THIS CODE! MUAHAHAHA!"); 
+    //In case you couldn't tell, because this is false this prints nothing.
+}else if(2+2==5){
+    System.out.println("This only executes if you live in an Orwellian dictatorship.");
+    //Oceania forever!
+}else if(Audraaron){
+    System.out.println("I had to put Audraaron somewhere.");
+}else{
+    System.out.println("End of the line...");
+    //This would execute if the above ifs all panned out false. Fortunately, Audraaron never dies.
+}
+```
+
+While loops execute if a condition is true. The difference between them and if statements is that it keeps executing. Careful, as this could lead to infinite loops. A way to break out of infinite loops is to use a break statement.
+
+```
+break;
+```
+
+```
+int x=0;
+
+while(true){
+    System.out.println(x*x);
+    x++;
+}
+/*continually gives squares:
+0
+1
+4
+9
+16
+25
+(etc)
+Keep in mind this will break things. Code that goes on forever is, unsurprisingly, bad.*/
+```
+
+For loops run for a certain number of times determined by the for loop.
+
+```
+for (int i=0; i<=
+```
 
 ```
 var x=35;
