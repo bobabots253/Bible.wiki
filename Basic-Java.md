@@ -69,9 +69,9 @@ Relational operators test if something is true or not.
 Examples include:
 * == (equals)
 * != (not equals)
-* &#62 (greater than)
+* > (greater than)
 * < (less than)
-* &#62= (greater than or equal to)
+* >= (greater than or equal to)
 * <= (i'm sure you can guess).
 
 ```
