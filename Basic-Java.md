@@ -14,6 +14,32 @@ All variables must be declared with a type. While you can create your own types,
 
 ***
 
+### **Strings and println**
+
+* A String is a type of object that stores a bit of text.
+
+```
+String x = "HeLlO WoRlD.";
+```
+
+*One can print a String using System.out.println() or System.out.print(). The difference between the two is that println makes a new line, while print just appends text to the end of the last line of text.
+
+```
+String x = "There are ";
+String y = "to say ";
+
+System.out.println(x);
+System.out.println("many different ways ");
+System.out.print(y);
+System.out.print("many different things.");
+
+/*Prints:
+  There are
+  many different ways to say many different things.*/
+```
+
+***
+
 ### **Casting types**
 Some types can be converted into others. For example, a double can be converted to an int, and vice versa.
 
@@ -35,8 +61,23 @@ Note that when casting int to double, it will cut off the decimal, rounding down
 
 * global variables, or fields, are declared inside a class (because everything is declared inside a class) but outside of everything else. This way, it can be used across all methods because it is outside them and thus extends to all of them
 
+***
+
 ### **Conditionals and Loops**
 
+* Relational operators test if something is true or not.
+* Examples include == (equals), != (not equals
+
+* If statements are statements that execute the code inside them if as a certain condition is true.
+
+
+```
+var x=35;
+var y=5*7;
+
+if(x==y)
+
+***
 
 Example:
 
