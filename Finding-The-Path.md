@@ -1,4 +1,12 @@
 # FINDING THE PATH
+
+Note: Make a video based off of Pathfinder.
+Things to cover:
+* How to open Pathfinder
+* How to add field background
+* (Ask Aidan/Aaron how new Pathfinder works)
+* (Ask how to apply)
+
 ### **Vannaka's path generator**
 * Very obsolete, do not use
 * Puts points and angles on graph, allowed for a visual presentation
