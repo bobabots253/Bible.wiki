@@ -1,11 +1,8 @@
 # FINDING THE PATH
 
-Note: Make a video based off of Pathfinder.
-Things to cover:
-* How to open Pathfinder
-* How to add field background
-* (Ask Aidan/Aaron how new Pathfinder works)
-* (Ask how to apply)
+[Here's a video.](https://www.youtube.com/watch?v=TrY-VwnVBec&feature=youtu.be)
+
+I think it's better than the walls of text below. Note that the walls of text are also outdated; we went back to Vannaka's after they updated with better things.
 
 ### **Vannaka's path generator**
 * Very obsolete, do not use
