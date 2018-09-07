@@ -220,13 +220,13 @@ public class CreativeAndInformativeName{
 
 ***
 
-### **Switch Statements**
-* Why (switch statements > if statements)-> cause  no one wants to write the comparison stuff   
-* If an int x variable equals 0 and it hits case 0, which has some code and no break, then it goes to case one, but the code still doesn't run anything in case 1 and so forth because it doesn't equal true
-* This is true unless you add a statement in case 0 which reassigns the value of x to equal 1, then it runs case 1 and then it breaks
-* In auto code from Code2018 it runs something like, switch(goal), then case 0 is like if scale is on our side, then do scale, after we break
-* If case 1 is false then case two runs and does switch, our default just goes to baseline
+### **Switch Statements**   
+* If an int x variable equals 0 and it hits case 0, which has some code and no break, then it goes to case one, but the code still doesn't run anything in case 1 and so forth because it doesn't equal true. This however just wastes time and processing, so add break statements to make code better.
+* This is true unless you add a statement in case 0 which reassigns the value of x to equal 1, then it runs case 1 and then it breaks (if there's a break statement in case 1).
+* In auto code from Code2018 it runs something like, switch(goal), then case 0 is like if scale is on our side, then do scale, after we break.
+* If case 1 is false then case two runs and does switch, our default just goes to baseline.
 * Switches are easier to read and quicker to type than if/else statements, but they can't test inequalities like if/else statements can.
+* You can only use ints and chars for the cases.
 
 ```
 public class SwitchExample{
@@ -255,12 +255,12 @@ public class SwitchExample{
 
 ***
 
-### **Over Loading**
-* When you give two methods with the same name with different parameters. Basically breaks things.
+### **Overloading**
+* When you give two methods with the same name with different parameters. Basically breaks things. Don't do it. Please.
 
 ***
 
-### **enumerated types**
-* custom primitive types, sorta like booleans with limited values. ex. position enumerated types in code 2018 have three values: left, center, and right. 
-* how to create: header is the access type enum and name, for position enum- public enum position{ define } 
+### **Enumerated Types**
+* Enumerated types are basically custom primitive types, sort of like booleans with limited values. For example, position enumerated types in code 2018 have three values: left, center, and right (for the positions of the robot).
+* To create an enumerated type,  header is the access type enum and name, for position enum- public enum position{ define } 
 * compare variable to a enum constant. to check for different states without using other data types.
