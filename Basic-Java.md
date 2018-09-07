@@ -220,36 +220,37 @@ public class CreativeAndInformativeName{
 
 ***
 
-### **Objects**
-* Data structures that can have things and can 
-
-***
-
-### **Inheritance**
-* Preacher example: Class Preacher can preach, make another class priest that extends preacher then give ability to baptize and then a cultist class that extends preacher that has the ability to recruit
-* Priest AND cultist can be preachers, but not all preachers are priest and cultist, that is why priest and cultist are able to do more than preacher
-
-***
-### **Array List**
-* Array list syntax: ArrayList<generic type> name = new ArrayList<same generic type>();
-* name.add(new generictype);, this is syntax for adding
-* going off preacher example, Make a arraylist that is named congreg, ie Congregation, that takes preacher as generic type. congreg.add(new Preacher); <- this works congreg.add(new Priest)<- this works congreg.get(0(this gets preacher)).preach() works, congreg.get(1(this gets priest)).preach() <- works, but congreg.get(1).baptize() does not work, this is because the array list assumes all the objects in the array are preachers
-* There is a solution ((Priest)congreg.get(1)).baptize();, note this does not work with preachers or cultist because they are not priest 
-***
-
-### **TIPS AND TRICKS**
-* Hold ctrl and press / to comment the highlighted section, press again to uncomment it
-* Ctrl + i to auto format, NANI
-
-***
-
 ### **Switch Statements**
 * Why (switch statements > if statements)-> cause  no one wants to write the comparison stuff   
 * If an int x variable equals 0 and it hits case 0, which has some code and no break, then it goes to case one, but the code still doesn't run anything in case 1 and so forth because it doesn't equal true
 * This is true unless you add a statement in case 0 which reassigns the value of x to equal 1, then it runs case 1 and then it breaks
 * In auto code from Code2018 it runs something like, switch(goal), then case 0 is like if scale is on our side, then do scale, after we break
 * If case 1 is false then case two runs and does switch, our default just goes to baseline
-* 
+
+```
+public class SwitchExample{
+
+     public static void main (String[]args){
+          int chooseAPath = 2;
+          String whichWay;
+          switch (chooseAPath) {
+               //These scenarios test chooseAPath and see if the int is equal to the cases below.
+               case 1: whichWay = "Drive robot across baseline.";
+                    break;
+               case 2: whichWay = "Drive robot to switch. Deliver a power cube.";
+                    break;
+               case 3: whichWay = "Drive robot to scale. Deliver a power cube.";
+                    break;
+               //These above cases don't have to be in order; they can be any number.
+               //All switch statements require a default, in case none apply.
+               default: whichWay = "Robot sits there during the auto period, doing nothing.";
+                    break;
+          }
+          System.out.println(whichWay);
+          //Prints out "Drive robot to switch. Deliver a power cube."
+     }
+}
+```
 
 ***
 
