@@ -226,6 +226,7 @@ public class CreativeAndInformativeName{
 * This is true unless you add a statement in case 0 which reassigns the value of x to equal 1, then it runs case 1 and then it breaks
 * In auto code from Code2018 it runs something like, switch(goal), then case 0 is like if scale is on our side, then do scale, after we break
 * If case 1 is false then case two runs and does switch, our default just goes to baseline
+* Switches are easier to read and quicker to type than if/else statements, but they can't test inequalities like if/else statements can.
 
 ```
 public class SwitchExample{
