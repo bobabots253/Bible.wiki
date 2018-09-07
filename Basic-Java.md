@@ -208,10 +208,11 @@ public class CreativeAndInformativeName{
 
 ### **Class**
 * Code goes under classes.
-* 3 different uses
-* make objects
-* run things
-* store stuff
+* By popular convention, classes are written with UpperCamelCase.
+* 3 different uses:
+  * make objects
+  * run things
+  * store stuff
 
 **Names of these actions**
 * Blueprint
