@@ -41,3 +41,8 @@ public static int howManyBoxes(drawBoxNumber){
      }
      return drawBoxNumber*4;
 }
+```
+You can, of course, add more parameters, have the function return different things, etc.
+
+
+### **Objects**
