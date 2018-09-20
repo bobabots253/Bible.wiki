@@ -6,11 +6,7 @@ I think it's better than the walls of text below. Note that the walls of text ar
 
 ### **Vannaka's path generator**
 * Very obsolete, do not use
-* Puts points and angles on graph, allowed for a visual presentation
-* As well as peak velocity, and acceleration 
-* generated CSV files, had to read off the files, passed the points in a loop to Talon SRX's and requires us to rely on Talon SRX's own PID loop
-* found out that passing and forcing it ourselves, we got a bunch of can frame stale errors
-* MORAL OF STORY: do **not** use 
+HAHAHAH JUST KIDDING
 
 *** 
 
