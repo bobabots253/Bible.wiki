@@ -1,14 +1,11 @@
-# Github Committing
+# Guide to VSCode and Github
+
+To code, you need somewhere to write code. That's called an IDE. So currently we are using ~~Eclipse~~ ~~IntelliJ~~ Visual Studios code. Here are some sites that can help you.
+[WPI (FRC) Guide](https://wpilib.screenstepslive.com/s/currentCS/m/79833/l/941601-vs-code-basics-and-wpilib-in-vs-code)
+[Visual Studios Code Guide](https://code.visualstudio.com/docs/getstarted/userinterface)
 
 If you're on this site, looking at this page, you should be aware that we use Github, a "web-based hosting service for version control" (taken verbatim from Wikipedia) for code. Basically, it's a way to save code online, make separate branches online so that different versions of code can be preserved, and to download back onto your computer and put into a real IDE so you can change code.
 
-## Cloning From Github
-We are currently using ~~Eclipse~~ ~~IntelliJ~~ Visual Studios code, so I'll show you how to clone a repository from Github to the IDE.
+Those of you who know how Github works, great. Those of you who don't, to use it you need to take a repository, clone it to VSCode, and then pull from it. Pulling just takes code and puts it on your computer. Then write some code, save it, and push to Github. Now you've updated the code for everyone.
 
-1. Go to the Github repository. Click the clone/download button and copy the link.
-
-2. Open Visual Studios code. Click Terminal at the top.
-
-3. Type "git clone <insert your link here>".
-
-4. Profit... maybe?
+_Please don't randomly mess around with robot code. It's complicated and it'd be hard to fix._
