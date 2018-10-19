@@ -4,9 +4,9 @@
 
 I think it's better than the walls of text below. Note that the walls of text are also outdated; we went back to Vannaka's after they updated with better things.
 
-~~ ### **Vannaka's path generator**
+### **Vannaka's path generator**
 * Very obsolete, do not use
-HAHAHAH JUST KIDDING ~~
+HAHAHAH JUST KIDDING
 
 *** 
 
@@ -54,4 +54,4 @@ HAHAHAH JUST KIDDING ~~
 * the drive is not multiplied by negative and is just positive
 * We calculate the robots yaw with the negative
 * In the auto command we make our sequential command and makwe with the go to trajec and if position is on the left then we invert it and flip the path
-* If the scale is on our side then the add the sequential path ~~
+* If the scale is on our side then the add the sequential path
