@@ -4,24 +4,24 @@
 
 I think it's better than the walls of text below. Note that the walls of text are also outdated; we went back to Vannaka's after they updated with better things.
 
-### **Vannaka's path generator**
-* Very obsolete, do not use
-HAHAHAH JUST KIDDING
+### **~~Vannaka's path generator~~**
+* ~~Very obsolete, do not use
+HAHAHAH JUST KIDDING~~
 
 *** 
 
-### **Jaci, aka our lady and savior**
-* No interface, no pre-generation of files before usage
-* Library in code which defines way points and path is generated when robot code is initiated
-* Good things are that there is no generated CSV and also does not rely on SRX PID loop
-* Her trajectory follower uses its own PID loop to generate speed  number which is passed to speed controllers
-* This makes it so that we don't need to rely on TalonSRX PID loop
-* Extremely accurate
-* Due to the fact that you are able to use gyro heading as a correction method
-* Able to look at our Gyro values and encoder values
-* One failure was that our auto path was not fast enough; this was because Eric didn't want the robot to tip and Joe didn't want to change it too much so the auto won't fail
-* alternate is a visual version of this, which uses Jaci's code
-**MORAL OF STORY: USE THIS BIH**
+### **~~Jaci, aka our lady and savior~~**
+* ~~No interface, no pre-generation of files before usage~~
+* ~~Library in code which defines way points and path is generated when robot code is initiated~~
+* ~~Good things are that there is no generated CSV and also does not rely on SRX PID loop~~
+* ~~Her trajectory follower uses its own PID loop to generate speed  number which is passed to speed controllers~~
+* ~~This makes it so that we don't need to rely on TalonSRX PID loop~~
+* ~~Extremely accurate~~
+* ~~Due to the fact that you are able to use gyro heading as a correction method~~
+* ~~Able to look at our Gyro values and encoder values~~
+* ~~One failure was that our auto path was not fast enough; this was because Eric didn't want the robot to tip and Joe didn't want to change it too much so the auto won't fail~~
+* ~~alternate is a visual version of this, which uses Jaci's code~~
+**~~MORAL OF STORY: USE THIS BIH~~**
 
 ***
 
