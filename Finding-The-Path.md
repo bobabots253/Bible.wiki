@@ -25,33 +25,33 @@ HAHAHAH JUST KIDDING~~
 
 ***
 
-**Now some Technical stuff**
-* Jaci's pathfinder runs off trajectory objects
-* Creates an array of way points, and trajectory can config objects
-* each way point has a value X, Y, and angle
-* X and Y are in meters and angles are in degress
-* Attempts to follow way points for the path
-* The traj object holds the max speed, max acceleration, max jerk, and other things
-**Some stuff in GoToTrajec**
-* First we make to pairs of objects, trajecRight and trajecLeft, and followerRight and follower Left
-* Then two boolean variables invert and isTimed
-* We then make a TrajectoryContainer container parameter and a double timeout
-* in there we refer to the container in the method with just container parameter and make a timeout 
-* In object of trajec that we create we the trajec in the container
-* We make a TankModifier and make a new Tank Modifier with trajec inside
-* We convert the constant of the wheel base into feet
-* We make two ternary statements that ask if invert is false set Left to Left and set Right to Right else we set it opposite
-* In the initializing method we reset gyro to 0
-* In execute we repeatedly do these couple things
-* We calculate the robots position Find the desired heading, which is basically the angle we turn the robot, and If invert is true then we flip the angle by multiplying by -1
-* We make a double turn and * it by angle differance
-* The we change the drive by adding turn to Left and subtracting from right
-* In is finished it checks if the left and right is done or if timed out is done, else we return the finished encoders
-**GoToTrajecReverse**
-* Some of this is opposite
-* this.invert is set to the same this but there is a ! symbol before the assignment
-* follower objects are set to the other side when invert is false and set to the same side when invert is true
-* the drive is not multiplied by negative and is just positive
-* We calculate the robots yaw with the negative
-* In the auto command we make our sequential command and makwe with the go to trajec and if position is on the left then we invert it and flip the path
-* If the scale is on our side then the add the sequential path
+**~~Now some Technical stuff~~**
+* ~~Jaci's pathfinder runs off trajectory objects~~
+* ~~Creates an array of way points, and trajectory can config objects~~
+* ~~each way point has a value X, Y, and angle~~
+* ~~X and Y are in meters and angles are in degress~~
+* ~~Attempts to follow way points for the path~~
+* ~~The traj object holds the max speed, max acceleration, max jerk, and other things~~
+**~~Some stuff in GoToTrajec~~**
+* ~~First we make to pairs of objects, trajecRight and trajecLeft, and followerRight and follower Left~~
+* ~~Then two boolean variables invert and isTimed~~
+* ~~We then make a TrajectoryContainer container parameter and a double timeout~~
+* ~~in there we refer to the container in the method with just container parameter and make a timeout~~ 
+* ~~In object of trajec that we create we the trajec in the container~~
+* ~~We make a TankModifier and make a new Tank Modifier with trajec inside~~
+* ~~We convert the constant of the wheel base into feet~~
+* ~~We make two ternary statements that ask if invert is false set Left to Left and set Right to Right else we set it opposite~~
+* ~~In the initializing method we reset gyro to 0~~
+* ~~In execute we repeatedly do these couple things~~
+* ~~We calculate the robots position Find the desired heading, which is basically the angle we turn the robot, and If invert is true then we flip the angle by multiplying by -1~~
+* ~~We make a double turn and * it by angle differance~~
+* ~~The we change the drive by adding turn to Left and subtracting from right~~
+* ~~In is finished it checks if the left and right is done or if timed out is done, else we return the finished encoders~~
+**~~GoToTrajecReverse~~**
+* ~~Some of this is opposite~~
+* ~~this.invert is set to the same this but there is a ! symbol before the assignment~~
+* ~~follower objects are set to the other side when invert is false and set to the same side when invert is true~~
+* ~~the drive is not multiplied by negative and is just positive~~
+* ~~We calculate the robots yaw with the negative~~
+* ~~In the auto command we make our sequential command and makwe with the go to trajec and if position is on the left then we invert it and flip the path~~
+* ~~If the scale is on our side then the add the sequential path~~
