@@ -66,3 +66,7 @@ number
 * The time it takes to finish a command is important
 * A Sequential command will run as soon as the the other sequential finishes
 * if you have a command group that does command after a sequence it doesn't matter if you add Par or Seq
+
+
+
+There are some slides [here](https://docs.google.com/presentation/d/11409nKwgc1vR0TxkldJkRw2iU2i82hGcBY0ilRiTdSc/edit#slide=id.g1e8e567bb7_0_57) if you want them.
