@@ -6,7 +6,7 @@ I think it's better than the walls of text below. Note that the walls of text ar
 
 ~~ ### **Vannaka's path generator**
 * Very obsolete, do not use
-HAHAHAH JUST KIDDING
+HAHAHAH JUST KIDDING ~~
 
 *** 
 
