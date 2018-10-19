@@ -4,7 +4,7 @@
 
 I think it's better than the walls of text below. Note that the walls of text are also outdated; we went back to Vannaka's after they updated with better things.
 
-### **Vannaka's path generator**
+~~ ### **Vannaka's path generator**
 * Very obsolete, do not use
 HAHAHAH JUST KIDDING
 
@@ -59,3 +59,4 @@ HAHAHAH JUST KIDDING
 
 
 
+~~
