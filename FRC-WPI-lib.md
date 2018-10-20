@@ -1,24 +1,25 @@
+Sorry about the lines of seemingly unexplained reference. The person who copied these down was trying to keep up with Eric, and the guy fixing the sentences doesn't know what he's (I'm) doing.
+
 ### **Robot Class**
-* There is no robot method, meaning do not MAKE CONSTRUCTOR
-* First method is robotInit
-* robotInit is initialized when the robot turns on
-* Used to initialize subsystems->init == initialize 
-* Also for cameras and choosers
-* disabledInit is called when the robot is disabled
-* disabledPeriodic is called repeatedly called while robot is being disabled
-* Roborio prevents motor from running when it is disabled
-* teleopInit called when enable in teleop mode
-* teleopPeriodic to call the scheduler to use commands 
-* autonomousInit to start autonomous command, create comamnd use .start checks to see if not null if true it runs.
-* autonomousPeriodic runs continuously when teleop is enabled 
-* testPeriodic uses the live window (prob will never use it)
+* There is no robot method, meaning do not MAKE CONSTRUCTOR.
+* The first method is robotInit which is initialized when the robot turns on.
+* robotInit is used to initialize subsystems; init == initialize.
+* robotInit also initializes cameras and choosers.
+* disabledInit is called when the robot is disabled.
+* disabledPeriodic is called repeatedly called while robot is being disabled.
+* Roborio prevents the motor from running when the robot is disabled.
+* teleopInit is called when the robot is enabled in teleop mode.
+* teleopPeriodic is used to call the scheduler to use commands.
+* autonomousInit is used to start autonomous command; create command, use .start to see if _____ is not null; if true it runs.
+* autonomousPeriodic runs continuously when teleop is enabled.
+* testPeriodic uses the live window. (don't worry; you probably will never use it)
 ***
 
 ### **Subsystems** 
-* Defined by motors, how it moves, and how it is controlled
-* The general structure of a subsystem includes the motors used, a method that uses the motors, and a default command
-* Setting something to a default command requires that says something like requires(Robot.subsystem)
-* Setting something as a default command makes it so that the command is running as long as the subsystem exists and as long as another command is not being used
+* Define motors, how the motor moves, and how it is controlled.
+* The general structure of a subsystem includes the motors used, a method that uses the motors, and a default command.
+* Setting something to a default command requires that says something like "requires(Robot.subsystem)."
+* Setting something as a default command makes it so that the command is running as long as the subsystem exists and as long as another command is not being used.
 * Create command disable default command-> requires(Robot.subsystem) and set Timeout-> 
 setTimeout(seconds) or how long it runs in seconds
 
