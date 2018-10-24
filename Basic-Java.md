@@ -64,7 +64,7 @@ Note that when casting int to double, it will cut off the decimal, rounding down
 * There are two parts in a variable -- declaration and assignment
 * Declaration allocates memory space to a variable/assignment stores value into the memory
 
-* global variables, or fields, are declared inside a class (because everything is declared inside a class) but outside of everything else. This way, it can be used across all methods because it is outside them and thus extends to all of them
+* Global variables, or fields, are declared inside a class (because everything is declared inside a class) but outside of everything else. This way, it can be used across all methods because it is outside them and thus extends to all of them.
 
 ***
 
@@ -253,11 +253,6 @@ public class SwitchExample{
      }
 }
 ```
-
-***
-
-### **Overloading**
-* When you give two methods with the same name with different parameters. Basically breaks things. Don't do it. Please.
 
 ***
 
